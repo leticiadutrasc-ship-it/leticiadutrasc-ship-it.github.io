@@ -55,6 +55,18 @@
   .wpp:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
   .wpp svg{width:20px;height:20px;fill:#C9A45C}
 
+  .nivel{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--ouro-esc);line-height:1.2}
+  .card.escuro{background:#15120F;border-color:#15120F;color:#F6F1E7;box-shadow:0 1px 2px rgba(26,23,20,.08),0 18px 34px -16px rgba(26,23,20,.55)}
+  .card.escuro .hat{color:#C9A45C}
+  .card.escuro .nivel{color:#E6CF9A}
+  .card.escuro .desc{color:rgba(246,241,231,.72)}
+  .card.escuro .ir{color:#F6F1E7}
+  .card.escuro .tit em{background-image:linear-gradient(90deg,#F0D79A,#C9A45C)}
+  .card.escuro:hover,.card.escuro:focus-visible{border-color:#C9A45C}
+  .sing{display:flex;align-items:center;gap:11px;margin-bottom:4px}
+  .sing img{width:30px;height:auto;display:block}
+  .sing b{display:block;font-size:1.02rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;line-height:1}
+  .sing small{display:block;font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--soft);margin-top:5px}
   .anim{animation:sobe .7s ease both}
   .cards li:nth-child(1) .anim{animation-delay:.08s} .cards li:nth-child(2) .anim{animation-delay:.16s} .cards li:nth-child(3) .anim{animation-delay:.24s} .wpp.anim{animation-delay:.32s}
   @keyframes sobe{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -75,24 +87,28 @@
         <span class="hat">Para empresárias · 2 encontros</span>
         <span class="tit">Consultoria <em>Pilar</em></span>
         <span class="fio"></span>
+        <span class="nivel">Eu monto a sua estratégia.</span>
         <span class="desc">Eu olho os 4 pilares do seu negócio (negócio, posicionamento, conteúdo e venda), identifico onde ele trava e te entrego o plano de ação: o que fazer e em que ordem.</span>
         <span class="ir">Quero a consultoria <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
       </a>
     </li>
     <li>
-      <a class="card anim" href="implementacao/">
+      <a class="card escuro anim" href="implementacao/">
         <span class="hat">Para empresárias · 90 dias</span>
         <span class="tit">Consultoria Pilar + <em>Implementação</em></span>
         <span class="fio"></span>
+        <span class="nivel">Eu faço com você.</span>
         <span class="desc">A consultoria completa e mais 90 dias em que eu entro no seu negócio e construo com você, no pilar onde você mais trava.</span>
         <span class="ir">Quero construir junto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
       </a>
     </li>
     <li>
       <a class="card anim" href="https://wa.me/5531987010961" target="_blank" rel="noopener">
+        <span class="sing"><img src="singular-simbolo.png" alt="" width="139" height="160"><span><b>Singular</b><small>Marketing digital</small></span></span>
         <span class="hat">Saúde, estética e beleza</span>
         <span class="tit">Gestão e produção de <em>redes sociais</em></span>
         <span class="fio"></span>
+        <span class="nivel">Eu faço por você.</span>
         <span class="desc">Pela Singular, com o Método CICLO: estratégia, conteúdo, anúncios e atendimento trabalhando juntos pra atrair, converter e fazer o paciente voltar. Pra clínicas e profissionais da saúde, estética e beleza.</span>
         <span class="ir">Quero a gestão <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
       </a>
