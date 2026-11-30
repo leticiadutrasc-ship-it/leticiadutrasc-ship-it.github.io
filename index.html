@@ -5,122 +5,203 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Letícia Sacca</title>
 <meta name="description" content="Consultoria e gestão de redes sociais · @leticiasacca">
-<meta name="theme-color" content="#F6F1E7">
+<meta name="theme-color" content="#EDE7DC">
 <link rel="icon" href="foto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --creme:#F6F1E7; --creme-2:#EFE7D8; --card:#FBF8F2; --ink:#1A1714; --soft:#6E665C;
-    --ouro:#B8913F; --ouro-esc:#8C6A2E; --ouro-grad:linear-gradient(90deg,#C9A45C,#8C6A2E);
-    --linha:rgba(140,106,46,.28);
+    --bg:#EDE7DC; --ink:#151210; --ink-2:#26211C; --soft:#6E665C; --branco:#FBF8F2;
+    --ouro:#C9A45C; --ouro-claro:#F0D79A; --ouro-esc:#8C6A2E;
     --sans:'Inter Tight','Helvetica Neue',Arial,sans-serif; --serif:'Playfair Display',Georgia,serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{-webkit-text-size-adjust:100%}
-  body{min-height:100vh;background:var(--creme);color:var(--ink);font-family:var(--sans);line-height:1.4;-webkit-font-smoothing:antialiased;
-    background-image:radial-gradient(ellipse at 50% -10%,rgba(201,164,92,.22),transparent 60%),linear-gradient(rgba(140,106,46,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(140,106,46,.06) 1px,transparent 1px);
-    background-size:auto,44px 44px,44px 44px;background-position:center top}
-  .wrap{max-width:460px;margin:0 auto;padding:44px max(18px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-right));display:flex;flex-direction:column;align-items:center;gap:30px}
+  body{min-height:100vh;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.4;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:440px;margin:0 auto;padding:48px max(18px,env(safe-area-inset-left)) calc(36px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-right));display:flex;flex-direction:column;gap:22px}
 
-  .topo{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
-  .foto{width:118px;height:118px;border-radius:50%;padding:3px;background:var(--ouro-grad);box-shadow:0 14px 34px rgba(140,106,46,.25)}
-  .foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--creme)}
-  .id{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 12px}
-  .sep{width:1px;height:18px;background:var(--ouro)}
-  .cargo{font-size:.72rem;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ouro-esc)}
-  .arroba{font-size:1.5rem;font-weight:500;letter-spacing:-.03em}
-  .arroba em{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;background-image:var(--ouro-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-right:2px}
+  /* topo */
+  .topo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+  .foto{width:104px;height:104px;border-radius:50%;overflow:hidden;box-shadow:0 14px 30px -12px rgba(21,18,16,.4)}
+  .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  h1{font-size:1.45rem;font-weight:600;letter-spacing:-.03em;margin-top:6px}
+  .bio{font-size:.95rem;font-weight:400;color:var(--soft);line-height:1.45}
+  .redes{display:flex;gap:12px;margin-top:8px}
+  .redes a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(21,18,16,.07);transition:background .2s,transform .2s}
+  .redes a:hover{background:rgba(21,18,16,.13);transform:translateY(-2px)}
+  .redes svg{width:21px;height:21px;fill:none;stroke:var(--ink);stroke-width:1.7}
 
-  .cards{width:100%;display:flex;flex-direction:column;gap:14px;list-style:none}
-  .card{position:relative;display:flex;flex-direction:column;gap:10px;padding:24px 22px 22px;border-radius:18px;text-decoration:none;color:inherit;
-    background:var(--card);border:1px solid var(--linha);box-shadow:0 1px 2px rgba(26,23,20,.04),0 14px 30px -16px rgba(140,106,46,.35);
-    transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
-  .card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--ouro-grad)}
-  .card:hover,.card:focus-visible{transform:translateY(-2px);border-color:var(--ouro);box-shadow:0 1px 2px rgba(26,23,20,.04),0 20px 36px -16px rgba(140,106,46,.45)}
-  .card:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
-  .hat{font-size:.68rem;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:var(--ouro-esc)}
-  .tit{font-size:1.9rem;font-weight:500;letter-spacing:-.045em;line-height:1}
-  .tit em{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;background-image:var(--ouro-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-right:3px}
-  .fio{width:44px;height:1px;background:var(--ouro)}
-  .desc{font-size:.95rem;font-weight:300;color:var(--soft);line-height:1.5}
-  .ir{display:inline-flex;align-items:center;gap:8px;margin-top:4px;font-size:.82rem;font-weight:500;letter-spacing:.02em;color:var(--ink)}
-  /* CTA como botão */
-  .ir{align-self:flex-start;margin-top:10px;padding:12px 18px;border-radius:999px;background:var(--ink);color:var(--creme);font-size:.85rem;box-shadow:0 10px 20px -12px rgba(26,23,20,.6)}
-  .card.escuro .ir{background:linear-gradient(90deg,#F0D79A,#C9A45C);color:#15120F}
-  .ir svg{width:14px;height:14px;transition:transform .25s}
-  .card:hover .ir svg{transform:translateX(3px)}
+  /* quiz cta */
+  .quiz{display:flex;align-items:center;gap:14px;padding:18px 18px 18px 16px;border-radius:26px;background:var(--ink);color:var(--branco);box-shadow:0 18px 34px -18px rgba(21,18,16,.7);cursor:pointer;border:0;font:inherit;text-align:left;width:100%;transition:transform .2s}
+  .quiz:hover{transform:translateY(-2px)}
+  .quiz .ico{flex:none;width:42px;height:42px;border-radius:50%;background:rgba(201,164,92,.18);display:grid;place-items:center}
+  .quiz .ico svg{width:20px;height:20px;stroke:var(--ouro-claro);fill:none;stroke-width:1.8}
+  .quiz b{display:block;font-size:1rem;font-weight:600;letter-spacing:-.01em}
+  .quiz small{display:block;font-size:.82rem;color:rgba(251,248,242,.68);margin-top:3px;line-height:1.35}
+  .quiz .seta{flex:none;margin-left:auto;width:34px;height:34px;border-radius:50%;background:rgba(251,248,242,.12);display:grid;place-items:center}
+  .quiz .seta svg{width:16px;height:16px;stroke:var(--branco);fill:none;stroke-width:1.8}
 
-  .wpp{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;border-radius:999px;text-decoration:none;
-    background:var(--ink);color:var(--creme);font-size:.95rem;font-weight:500;letter-spacing:.01em;box-shadow:0 14px 30px -14px rgba(26,23,20,.55);transition:transform .25s}
-  .wpp:hover{transform:translateY(-2px)}
-  .wpp:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
-  .wpp svg{width:20px;height:20px;fill:#C9A45C}
+  /* vitrine */
+  .titulo{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-top:6px}
+  .titulo::before{content:"";width:0;height:0;border-left:8px solid var(--ouro);border-top:5px solid transparent;border-bottom:5px solid transparent}
+  .vitrine{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * max(18px,env(safe-area-inset-left)));padding:2px max(18px,env(safe-area-inset-left)) 8px;scrollbar-width:none}
+  .vitrine::-webkit-scrollbar{display:none}
+  .prod{flex:none;width:152px;scroll-snap-align:start;display:flex;flex-direction:column;gap:8px}
+  .capa{position:relative;height:198px;border-radius:16px;overflow:hidden;padding:16px 14px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 26px -16px rgba(21,18,16,.55)}
+  .capa .tag{position:absolute;top:12px;left:12px;font-size:.6rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
+  .capa .t{font-size:1.25rem;font-weight:600;letter-spacing:-.04em;line-height:1}
+  .capa .t em{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+  .capa .n{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;margin-top:10px;opacity:.7}
+  .c1{background:linear-gradient(160deg,#F3E9D8,#D9C29C);color:var(--ink)}
+  .c1 .tag{background:rgba(21,18,16,.08)}
+  .c1 .t em{color:var(--ouro-esc)}
+  .c2{background:radial-gradient(circle at 80% 10%,rgba(201,164,92,.35),transparent 55%),#15120F;color:var(--branco)}
+  .c2 .tag{background:rgba(201,164,92,.2);color:var(--ouro-claro)}
+  .c2 .t em{color:var(--ouro-claro)}
+  .c3{background:#0E0D0C;color:var(--branco)}
+  .c3 .tag{background:rgba(251,248,242,.1)}
+  .c3 img{position:absolute;top:66px;right:16px;width:42px;opacity:.9}
+  .c3 .t em{color:var(--ouro-claro)}
+  .prod .nome{font-size:.78rem;font-weight:600;letter-spacing:.02em;text-transform:uppercase;line-height:1.25;min-height:2.5em}
+  .prod .ver{align-self:flex-start;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:var(--ink);color:var(--branco)}
 
-  .nivel{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--ouro-esc);line-height:1.2}
-  .card.escuro{background:#15120F;border-color:#15120F;color:#F6F1E7;box-shadow:0 1px 2px rgba(26,23,20,.08),0 18px 34px -16px rgba(26,23,20,.55)}
-  .card.escuro .hat{color:#C9A45C}
-  .card.escuro .nivel{color:#E6CF9A}
-  .card.escuro .desc{color:rgba(246,241,231,.72)}
-  .card.escuro .ir{color:#F6F1E7}
-  .card.escuro .tit em{background-image:linear-gradient(90deg,#F0D79A,#C9A45C)}
-  .card.escuro:hover,.card.escuro:focus-visible{border-color:#C9A45C}
-  .sing{display:flex;align-items:center;gap:11px;margin-bottom:4px}
-  .sing img{width:30px;height:auto;display:block}
-  .sing b{display:block;font-size:1.02rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;line-height:1}
-  .sing small{display:block;font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--soft);margin-top:5px}
-  .anim{animation:sobe .7s ease both}
-  .cards li:nth-child(1) .anim{animation-delay:.08s} .cards li:nth-child(2) .anim{animation-delay:.16s} .cards li:nth-child(3) .anim{animation-delay:.24s} .wpp.anim{animation-delay:.32s}
-  @keyframes sobe{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-  @media (prefers-reduced-motion:reduce){.anim{animation:none}.card,.wpp{transition:none}}
-  @media (max-width:360px){.tit{font-size:1.65rem}.wrap{gap:24px}}
+  /* cards de link */
+  .link{display:flex;align-items:center;gap:14px;padding:16px;border-radius:24px;background:var(--ink);color:var(--branco);box-shadow:0 16px 30px -18px rgba(21,18,16,.7);transition:transform .2s}
+  .link:hover{transform:translateY(-2px)}
+  .link.cinza{background:var(--ink-2)}
+  .link .mini{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;overflow:hidden}
+  .link .mini.dourado{background:linear-gradient(160deg,#F3E9D8,#D9C29C)}
+  .link .mini.preto{background:#0E0D0C;border:1px solid rgba(201,164,92,.35)}
+  .link .mini img{width:26px}
+  .link .mini span{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--ouro-esc)}
+  .link b{display:block;font-size:.95rem;font-weight:600;letter-spacing:.01em;text-transform:uppercase}
+  .link small{display:block;font-size:.82rem;color:rgba(251,248,242,.66);margin-top:3px;line-height:1.35}
+  .link .ext{flex:none;margin-left:auto;width:18px;height:18px;stroke:rgba(251,248,242,.7);fill:none;stroke-width:1.7}
+
+  /* whatsapp */
+  .wpp{border-radius:26px;padding:18px;background:linear-gradient(160deg,#F3E9D8,#D9C29C);color:var(--ink);display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 30px -18px rgba(140,106,46,.6);position:relative;overflow:hidden}
+  .wpp::after{content:"";position:absolute;right:-28px;top:-28px;width:120px;height:120px;border-radius:50%;border:14px solid rgba(255,255,255,.25)}
+  .wpp .linha{display:flex;align-items:center;gap:12px}
+  .wpp .ico{width:42px;height:42px;border-radius:50%;background:rgba(21,18,16,.08);display:grid;place-items:center}
+  .wpp .ico svg{width:20px;height:20px;fill:var(--ink)}
+  .wpp b{display:block;font-size:1rem;font-weight:600}
+  .wpp small{display:block;font-size:.78rem;color:var(--soft)}
+  .wpp .assunto{font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .wpp .btn{text-align:center;padding:13px;border-radius:999px;background:var(--ink);color:var(--branco);font-size:.88rem;font-weight:500}
+
+  footer{text-align:center;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+  footer em{font-family:var(--serif);text-transform:none;letter-spacing:0;font-size:.9rem;color:var(--ouro-esc)}
+
+  /* quiz modal */
+  .modal{position:fixed;inset:0;background:rgba(21,18,16,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;z-index:10}
+  .modal.on{display:flex}
+  .folha{width:100%;max-width:440px;background:var(--bg);border-radius:28px 28px 0 0;padding:22px 20px calc(26px + env(safe-area-inset-bottom));animation:sobe .3s ease}
+  @keyframes sobe{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+  .barra{display:flex;gap:6px;margin-bottom:20px}
+  .barra i{flex:1;height:4px;border-radius:4px;background:rgba(21,18,16,.12)}
+  .barra i.on{background:var(--ink)}
+  .fechar{position:absolute;right:18px;top:16px}
+  .folha h2{font-size:1.3rem;font-weight:600;letter-spacing:-.03em;line-height:1.2;margin-bottom:16px}
+  .op{display:block;width:100%;text-align:left;font:inherit;font-size:.95rem;padding:15px 16px;margin-bottom:10px;border-radius:16px;border:1px solid rgba(21,18,16,.12);background:var(--branco);color:var(--ink);cursor:pointer;transition:border-color .2s,transform .2s}
+  .op:hover{border-color:var(--ink);transform:translateY(-1px)}
+  .res .hat{font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro-esc);margin-bottom:8px}
+  .res h2 em{font-family:var(--serif);font-weight:400;color:var(--ouro-esc)}
+  .res p{font-size:.95rem;color:var(--soft);line-height:1.5;margin-bottom:18px}
+  .res .go{display:block;text-align:center;padding:15px;border-radius:999px;background:var(--ink);color:var(--branco);font-weight:500}
+  .res .voltar{display:block;text-align:center;margin-top:12px;font-size:.82rem;color:var(--soft);background:none;border:0;font:inherit;cursor:pointer;width:100%}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="topo anim">
+  <header class="topo">
     <div class="foto"><img src="foto.jpg" alt="Letícia Sacca" width="460" height="460"></div>
-    <div class="id"><h1 class="arroba">@leticiasacca</h1><span class="sep"></span><span class="cargo">Estrategista digital</span></div>
+    <h1>Letícia Sacca</h1>
+    <p class="bio">Responda 3 perguntas e descubra<br>o melhor caminho pra crescer o seu negócio comigo ↓</p>
   </header>
 
-  <ul class="cards">
-    <li>
-      <a class="card anim" href="consultoria/">
-        <span class="hat">Para empresárias · 2 encontros</span>
-        <span class="tit">Consultoria <em>Pilar</em></span>
-        <span class="fio"></span>
-        <span class="nivel">Eu monto a sua estratégia.</span>
-        <span class="desc">Eu analiso os 4 pilares do seu negócio (negócio, posicionamento, conteúdo e venda), identifico onde ele trava e te entrego o plano de ação: o que fazer e em que ordem.</span>
-        <span class="ir">Quero a consultoria <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-      </a>
-    </li>
-    <li>
-      <a class="card escuro anim" href="implementacao/">
-        <span class="hat">Para empresárias · 90 dias</span>
-        <span class="tit">Consultoria Pilar + <em>Implementação</em></span>
-        <span class="fio"></span>
-        <span class="nivel">Eu faço com você.</span>
-        <span class="desc">A consultoria completa e mais 90 dias em que eu entro no seu negócio e construo com você, no pilar onde você mais trava.</span>
-        <span class="ir">Quero construir junto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-      </a>
-    </li>
-    <li>
-      <a class="card anim" href="https://singular-estetica.netlify.app" target="_blank" rel="noopener">
-        <span class="sing"><img src="singular-simbolo.png" alt="" width="139" height="160"><span><b>Singular</b><small>Assessoria de marketing</small></span></span>
-        <span class="tit">Gestão de <em>redes sociais</em></span>
-        <span class="fio"></span>
-        <span class="nivel">Eu faço por você.</span>
-        <span class="desc">Pela Singular, com o Método CICLO: estratégia, conteúdo, anúncios e atendimento trabalhando juntos pra atrair, converter e fazer o paciente voltar. Pra clínicas e profissionais da saúde, estética e beleza.</span>
-        <span class="ir">Quero a gestão <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-      </a>
-    </li>
-  </ul>
+  <button class="quiz" type="button" id="abrirQuiz">
+    <span class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+    <span><b>Como eu posso crescer seu negócio?</b><small>Vamos entender seu momento e te indicar o caminho ideal.</small></span>
+    <span class="seta"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </button>
 
-  <a class="wpp anim" href="https://wa.me/5531987010961" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg>
-    Falar com o comercial
+  <div class="titulo">Como posso te ajudar hoje</div>
+  <div class="vitrine">
+    <a class="prod" href="consultoria/">
+      <div class="capa c1"><span class="tag">2 encontros</span><span class="t">Consultoria <em>Pilar</em></span><span class="n">Eu monto a sua estratégia</span></div>
+      <span class="nome">Consultoria Pilar</span><span class="ver">Ver detalhes</span>
+    </a>
+    <a class="prod" href="implementacao/">
+      <div class="capa c2"><span class="tag">90 dias</span><span class="t">Pilar + <em>Implementação</em></span><span class="n">Eu faço com você</span></div>
+      <span class="nome">Consultoria + Implementação</span><span class="ver">Ver detalhes</span>
+    </a>
+    <a class="prod" href="https://singular-estetica.netlify.app" target="_blank" rel="noopener">
+      <div class="capa c3"><span class="tag" style="letter-spacing:.08em">Assessoria de marketing</span><img src="singular-simbolo.png" alt=""><span class="t">Gestão de <em>redes sociais</em></span><span class="n">Eu faço por você</span></div>
+      <span class="nome">Gestão de redes sociais</span><span class="ver">Ver detalhes</span>
+    </a>
+  </div>
+
+  <a class="wpp" href="https://wa.me/5531987010961" target="_blank" rel="noopener">
+    <span class="linha"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg></span><span><b>WhatsApp</b><small>Atendimento comercial</small></span></span>
+    <span class="assunto">Consultoria e gestão</span>
+    <span class="btn">Iniciar conversa →</span>
   </a>
+
+  <footer>Letícia <em>Sacca</em></footer>
 </div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Descubra o melhor caminho">
+  <div class="folha" id="folha" style="position:relative"></div>
+</div>
+
+<script>
+  const WPP = 'https://wa.me/5531987010961';
+  const perguntas = [
+    {q:'Qual é a sua área?', ops:[
+      ['Saúde, estética ou beleza (clínica, consultório, studio)','saude'],
+      ['Outro tipo de negócio','outro']]},
+    {q:'Onde você sente que mais trava hoje?', ops:[
+      ['Não sei o que fazer: falta estratégia','estrategia'],
+      ['Sei o que fazer, mas não consigo colocar em prática','execucao'],
+      ['Não tenho tempo pra cuidar das redes','tempo']]},
+    {q:'Como você prefere que eu te ajude?', ops:[
+      ['Monta a estratégia que eu executo','monta'],
+      ['Constrói comigo, lado a lado','junto'],
+      ['Faz por mim','faz']]}
+  ];
+  const resultados = {
+    pilar:{hat:'Seu caminho',t:'Consultoria <em>Pilar</em>',p:'Eu analiso os 4 pilares do seu negócio, identifico onde ele trava e te entrego o plano de ação: o que fazer e em que ordem.',href:'consultoria/',cta:'Quero a consultoria'},
+    impl:{hat:'Seu caminho',t:'Consultoria Pilar + <em>Implementação</em>',p:'A consultoria completa e mais 90 dias em que eu entro no seu negócio e construo com você, no pilar onde você mais trava.',href:'implementacao/',cta:'Quero construir junto'},
+    sing:{hat:'Seu caminho',t:'Gestão de <em>redes sociais</em>',p:'Pela minha assessoria de marketing, com o Método CICLO: estratégia, conteúdo, anúncios e atendimento trabalhando juntos pra atrair, converter e fazer o paciente voltar.',href:'https://singular-estetica.netlify.app',cta:'Quero a gestão'}
+  };
+  const modal=document.getElementById('modal'), folha=document.getElementById('folha');
+  let resp=[];
+  function decide(){
+    const [area,trava,modo]=resp;
+    if(modo==='faz') return area==='saude'?'sing':'impl';
+    if(modo==='junto'||trava==='execucao') return 'impl';
+    if(trava==='tempo') return area==='saude'?'sing':'impl';
+    return 'pilar';
+  }
+  function barra(i){return '<div class="barra">'+perguntas.map((_,k)=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div>'}
+  function render(){
+    const i=resp.length;
+    if(i<perguntas.length){
+      const p=perguntas[i];
+      folha.innerHTML=barra(i)+'<h2>'+p.q+'</h2>'+p.ops.map(o=>'<button class="op" data-v="'+o[1]+'">'+o[0]+'</button>').join('');
+      folha.querySelectorAll('.op').forEach(b=>b.onclick=()=>{resp.push(b.dataset.v);render()});
+    }else{
+      const r=resultados[decide()], ext=r.href.startsWith('http');
+      folha.innerHTML='<div class="res">'+barra(perguntas.length)+'<div class="hat">'+r.hat+'</div><h2>'+r.t+'</h2><p>'+r.p+'</p><a class="go" href="'+r.href+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+r.cta+' →</a><button class="voltar" id="refazer">Refazer</button></div>';
+      document.getElementById('refazer').onclick=()=>{resp=[];render()};
+    }
+  }
+  document.getElementById('abrirQuiz').onclick=()=>{resp=[];render();modal.classList.add('on')};
+  modal.onclick=e=>{if(e.target===modal)modal.classList.remove('on')};
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('on')});
+</script>
 </body>
 </html>
