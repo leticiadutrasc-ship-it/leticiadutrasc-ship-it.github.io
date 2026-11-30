@@ -27,7 +27,7 @@
   .foto{width:104px;height:104px;border-radius:50%;overflow:hidden;box-shadow:0 14px 30px -12px rgba(21,18,16,.4)}
   .foto img{width:100%;height:100%;object-fit:cover;display:block}
   h1{font-size:1.45rem;font-weight:600;letter-spacing:-.03em;margin-top:6px}
-  .bio{font-size:.95rem;font-weight:400;color:var(--soft);line-height:1.45}
+  .bio{text-wrap:balance;max-width:330px;font-size:.95rem;font-weight:400;color:var(--soft);line-height:1.45}
   .redes{display:flex;gap:12px;margin-top:8px}
   .redes a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(21,18,16,.07);transition:background .2s,transform .2s}
   .redes a:hover{background:rgba(21,18,16,.13);transform:translateY(-2px)}
@@ -46,7 +46,7 @@
   /* vitrine */
   .titulo{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-top:6px}
   .titulo::before{content:"";width:0;height:0;border-left:8px solid var(--ouro);border-top:5px solid transparent;border-bottom:5px solid transparent}
-  .vitrine{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * max(18px,env(safe-area-inset-left)));padding:2px max(18px,env(safe-area-inset-left)) 8px;scrollbar-width:none}
+  .vitrine{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 8px;scrollbar-width:none}
   .vitrine::-webkit-scrollbar{display:none}
   .prod{flex:none;width:152px;scroll-snap-align:start;display:flex;flex-direction:column;gap:8px}
   .capa{position:relative;height:198px;border-radius:16px;overflow:hidden;padding:16px 14px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 26px -16px rgba(21,18,16,.55)}
@@ -119,7 +119,7 @@
   <header class="topo">
     <div class="foto"><img src="foto.jpg" alt="Letícia Sacca" width="460" height="460"></div>
     <h1>Letícia Sacca</h1>
-    <p class="bio">Responda 3 perguntas e descubra<br>o melhor caminho pra crescer o seu negócio comigo ↓</p>
+    <p class="bio">Responda 3 perguntas e descubra o melhor caminho pra crescer o seu negócio comigo ↓</p>
   </header>
 
   <button class="quiz" type="button" id="abrirQuiz">
