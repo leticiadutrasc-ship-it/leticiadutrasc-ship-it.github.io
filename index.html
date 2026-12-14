@@ -13,7 +13,7 @@
 <style>
   :root{
     --bg:#EDE7DC; --ink:#151210; --ink-2:#26211C; --soft:#6E665C; --branco:#FBF8F2;
-    --ouro:#C9A45C; --ouro-claro:#F0D79A; --ouro-esc:#8C6A2E;
+    --ouro:#A8A29A; --ouro-claro:#E2DFDA; --ouro-esc:#6B665E;
     --sans:'Inter Tight','Helvetica Neue',Arial,sans-serif; --serif:'Playfair Display',Georgia,serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -36,7 +36,7 @@
   /* quiz cta */
   .quiz{display:flex;align-items:center;gap:14px;padding:18px 18px 18px 16px;border-radius:26px;background:var(--ink);color:var(--branco);box-shadow:0 18px 34px -18px rgba(21,18,16,.7);cursor:pointer;border:0;font:inherit;text-align:left;width:100%;transition:transform .2s}
   .quiz:hover{transform:translateY(-2px)}
-  .quiz .ico{flex:none;width:42px;height:42px;border-radius:50%;background:rgba(201,164,92,.18);display:grid;place-items:center}
+  .quiz .ico{flex:none;width:42px;height:42px;border-radius:50%;background:rgba(168,162,154,.18);display:grid;place-items:center}
   .quiz .ico svg{width:20px;height:20px;stroke:var(--ouro-claro);fill:none;stroke-width:1.8}
   .quiz b{display:block;font-size:1rem;font-weight:600;letter-spacing:-.01em}
   .quiz small{display:block;font-size:.82rem;color:rgba(251,248,242,.68);margin-top:3px;line-height:1.35}
@@ -54,11 +54,11 @@
   .capa .t{font-size:1.25rem;font-weight:600;letter-spacing:-.04em;line-height:1}
   .capa .t em{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
   .capa .n{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;margin-top:10px;opacity:.7}
-  .c1{background:linear-gradient(160deg,#F3E9D8,#D9C29C);color:var(--ink)}
+  .c1{background:linear-gradient(160deg,#F4F2EE,#CFCAC3);color:var(--ink)}
   .c1 .tag{background:rgba(21,18,16,.08)}
   .c1 .t em{color:var(--ouro-esc)}
-  .c2{background:radial-gradient(circle at 80% 10%,rgba(201,164,92,.35),transparent 55%),#15120F;color:var(--branco)}
-  .c2 .tag{background:rgba(201,164,92,.2);color:var(--ouro-claro)}
+  .c2{background:radial-gradient(circle at 80% 10%,rgba(168,162,154,.35),transparent 55%),#15120F;color:var(--branco)}
+  .c2 .tag{background:rgba(168,162,154,.2);color:var(--ouro-claro)}
   .c2 .t em{color:var(--ouro-claro)}
   .c3{background:#0E0D0C;color:var(--branco)}
   .c3 .tag{background:rgba(251,248,242,.1)}
@@ -72,8 +72,8 @@
   .link:hover{transform:translateY(-2px)}
   .link.cinza{background:var(--ink-2)}
   .link .mini{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;overflow:hidden}
-  .link .mini.dourado{background:linear-gradient(160deg,#F3E9D8,#D9C29C)}
-  .link .mini.preto{background:#0E0D0C;border:1px solid rgba(201,164,92,.35)}
+  .link .mini.dourado{background:linear-gradient(160deg,#F4F2EE,#CFCAC3)}
+  .link .mini.preto{background:#0E0D0C;border:1px solid rgba(168,162,154,.35)}
   .link .mini img{width:26px}
   .link .mini span{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--ouro-esc)}
   .link b{display:block;font-size:.95rem;font-weight:600;letter-spacing:.01em;text-transform:uppercase}
@@ -81,7 +81,7 @@
   .link .ext{flex:none;margin-left:auto;width:18px;height:18px;stroke:rgba(251,248,242,.7);fill:none;stroke-width:1.7}
 
   /* whatsapp */
-  .wpp{border-radius:26px;padding:18px;background:linear-gradient(160deg,#F3E9D8,#D9C29C);color:var(--ink);display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 30px -18px rgba(140,106,46,.6);position:relative;overflow:hidden}
+  .wpp{border-radius:26px;padding:18px;background:linear-gradient(160deg,#F4F2EE,#CFCAC3);color:var(--ink);display:flex;flex-direction:column;gap:14px;box-shadow:0 16px 30px -18px rgba(107,102,94,.6);position:relative;overflow:hidden}
   .wpp::after{content:"";position:absolute;right:-28px;top:-28px;width:120px;height:120px;border-radius:50%;border:14px solid rgba(255,255,255,.25)}
   .wpp .linha{display:flex;align-items:center;gap:12px}
   .wpp .ico{width:42px;height:42px;border-radius:50%;background:rgba(21,18,16,.08);display:grid;place-items:center}
@@ -131,12 +131,12 @@
   <div class="titulo">Como posso te ajudar hoje</div>
   <div class="vitrine">
     <a class="prod" href="consultoria/">
-      <div class="capa c1"><span class="tag">2 encontros</span><span class="t">Consultoria <em>Pilar</em></span><span class="n">Eu monto a sua estratégia</span></div>
-      <span class="nome">Consultoria Pilar</span><span class="ver">Ver detalhes</span>
+      <div class="capa c1"><span class="tag">2 encontros</span><span class="t">CICLO <em>Express</em></span><span class="n">Eu monto o seu plano</span></div>
+      <span class="nome">Consultoria CICLO Express</span><span class="ver">Ver detalhes</span>
     </a>
     <a class="prod" href="implementacao/">
-      <div class="capa c2"><span class="tag">90 dias</span><span class="t">Pilar + <em>Implementação</em></span><span class="n">Eu faço com você</span></div>
-      <span class="nome">Consultoria + Implementação</span><span class="ver">Ver detalhes</span>
+      <div class="capa c2"><span class="tag">90 dias</span><span class="t">CICLO + <em>Implementação</em></span><span class="n">Eu construo com você</span></div>
+      <span class="nome">Consultoria CICLO + Implementação</span><span class="ver">Ver detalhes</span>
     </a>
     <a class="prod" href="https://singular-estetica.netlify.app" target="_blank" rel="noopener">
       <div class="capa c3"><span class="tag" style="letter-spacing:.08em">Assessoria de marketing</span><img src="singular-simbolo.png" alt=""><span class="t">Gestão de <em>redes sociais</em></span><span class="n">Eu faço por você</span></div>
@@ -173,8 +173,8 @@
       ['Faz por mim','faz']]}
   ];
   const resultados = {
-    pilar:{hat:'Seu caminho',t:'Consultoria <em>Pilar</em>',p:'Eu analiso os 4 pilares do seu negócio, identifico onde ele trava e te entrego o plano de ação: o que fazer e em que ordem.',href:'consultoria/',cta:'Quero a consultoria'},
-    impl:{hat:'Seu caminho',t:'Consultoria Pilar + <em>Implementação</em>',p:'A consultoria completa e mais 90 dias em que eu entro no seu negócio e construo com você, no pilar onde você mais trava.',href:'implementacao/',cta:'Quero construir junto'},
+    pilar:{hat:'Seu caminho',t:'Consultoria CICLO <em>Express</em>',p:'Eu analiso as 3 etapas do seu negócio (Negócio, Conteúdo e Posicionamento, Vendas), identifico onde ele trava e te entrego o plano de ação: o que fazer, em que ordem e como.',href:'consultoria/',cta:'Quero a consultoria'},
+    impl:{hat:'Seu caminho',t:'Consultoria CICLO + <em>Implementação</em>',p:'A consultoria completa e mais 90 dias construindo junto com você, na etapa onde você mais trava.',href:'implementacao/',cta:'Quero construir junto'},
     sing:{hat:'Seu caminho',t:'Gestão de <em>redes sociais</em>',p:'Pela minha assessoria de marketing, com o Método CICLO: estratégia, conteúdo, anúncios e atendimento trabalhando juntos pra atrair, converter e fazer o paciente voltar.',href:'https://singular-estetica.netlify.app',cta:'Quero a gestão'}
   };
   const modal=document.getElementById('modal'), folha=document.getElementById('folha');
